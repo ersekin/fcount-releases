@@ -1,0 +1,12 @@
+{
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "required": false,
+  "apkUrl": "https://github.com/ersekin/fcount-releases/releases/download/v1.2.0/FCount.apk",
+  "apkSha256": "d2afb1e47755154d9ccae6b79cf7bc80e224018fdc004bcaa966b2ac4343a076",
+  "releaseNotes": [
+    "Виджет работает через мобильный интернет и домашнюю сеть.",
+    "Код привязки можно скопировать в Telegram и вставить одной кнопкой.",
+    "Приложение проверяет обновления на GitHub, контрольную сумму и подпись APK."
+  ]
+}
