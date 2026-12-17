@@ -1,11 +1,10 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3.0",
+  "versionCode": 5,
+  "versionName": "1.3.1",
   "required": false,
-  "apkUrl": "https://github.com/ersekin/fcount-releases/releases/download/v1.3.0/FCount.apk",
-  "apkSha256": "5b0e3afc02a2b5d301c316e6d19ff0fa3a5080e2949abc50e2e363fbd5318049",
+  "apkUrl": "https://github.com/ersekin/fcount-releases/releases/download/v1.3.1/FCount.apk",
+  "apkSha256": "78e57e32145aff7aff73a469692cae3b7bfdf36ce03af8b18702fc3a33216adf",
   "releaseNotes": [
-    "Две шкалы калорий и белка с остатками.",
-    "Нажатие открывает домашний дневник. Перед первым входом настройте сертификат и личный QR."
+    "Обновлён виджет. Крупные значения калорий и белка, две шкалы и стрелка перехода в дневник."
   ]
 }
