@@ -1,12 +1,11 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2.0",
+  "versionCode": 4,
+  "versionName": "1.3.0",
   "required": false,
-  "apkUrl": "https://github.com/ersekin/fcount-releases/releases/download/v1.2.0/FCount.apk",
-  "apkSha256": "d2afb1e47755154d9ccae6b79cf7bc80e224018fdc004bcaa966b2ac4343a076",
+  "apkUrl": "https://github.com/ersekin/fcount-releases/releases/download/v1.3.0/FCount.apk",
+  "apkSha256": "5b0e3afc02a2b5d301c316e6d19ff0fa3a5080e2949abc50e2e363fbd5318049",
   "releaseNotes": [
-    "Виджет работает через мобильный интернет и домашнюю сеть.",
-    "Код привязки можно скопировать в Telegram и вставить одной кнопкой.",
-    "Приложение проверяет обновления на GitHub, контрольную сумму и подпись APK."
+    "Две шкалы калорий и белка с остатками.",
+    "Нажатие открывает домашний дневник. Перед первым входом настройте сертификат и личный QR."
   ]
 }
