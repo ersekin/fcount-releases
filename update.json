@@ -1,10 +1,11 @@
 {
-  "versionCode": 6,
-  "versionName": "1.3.2",
+  "versionCode": 9,
+  "versionName": "2.2.0",
   "required": false,
-  "apkUrl": "https://github.com/ersekin/fcount-releases/releases/download/v1.3.2/FCount.apk",
-  "apkSha256": "3907e22c7edcc65733dcf4811efdd512bf11c80e70fb5e942aa1fab63c33295f",
+  "apkUrl": "https://github.com/ersekin/fcount-releases/releases/download/v2.2.0/FCount.apk",
+  "apkSha256": "e3eb7212e06e4db6eaac347d3f1cb3436e08eb01089bd151e9b17a118a5d84f4",
   "releaseNotes": [
-    "Компактная карточка по макету. Крупные цифры без знака приблизительного значения, ровные интервалы и две шкалы."
+    "Проверка обновлений при открытии FCount и установка из приложения.",
+    "Подключение к домашнему серверу на Raspberry Pi. Для перехода с 1.3.2 может потребоваться новая привязка."
   ]
 }
